@@ -2,7 +2,7 @@ api:
   replicas: 3
   image:
     repository: ghcr.io/ayoub-boukakar/ensah-api
-    tag: "688b3bb9be82dc7808856a62549b1398d978d609"
+    tag: "920cd063fb09e51a57378eeec1a5ce309a5832ee"
   resources:
     requests: { cpu: 200m, memory: 256Mi }
     limits: { cpu: "1", memory: 512Mi }
