@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+*.log
+*.zip
+*.tar
+kubeconfig*
+*.kubeconfig
+.env
+*.key
+*.pem
+argocd-admin*.txt
