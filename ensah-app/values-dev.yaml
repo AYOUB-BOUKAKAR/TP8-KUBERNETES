@@ -2,7 +2,7 @@ api:
   replicas: 1
   image:
     repository: ghcr.io/ayoub-boukakar/ensah-api
-    tag: "679b43b12f124fad4fabf3bd08db18cfd200602c"
+    tag: "688b3bb9be82dc7808856a62549b1398d978d609"
 frontend:
   replicas: 1
 postgres:
